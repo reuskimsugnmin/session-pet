@@ -178,7 +178,7 @@ Dock 이나 Launchpad 에서 띄운 앱은 macOS 가 아주 좁은 PATH(`/usr/bi
 
 - **읽기 전용으로 읽는 것**: Claude Code 세션 기록(`~/.claude/sessions/`, `~/.claude/projects/`),
   Codex 세션 기록(`~/.codex/sessions/`), Orca 가 있으면 그 CLI 출력과
-  `~/Library/Application Support/orca/agent-hooks/last-status.json`.
+  `~/Library/Application Support/orca/agent-hooks/` 의 훅 기록(`last-status.db`, 옛 Orca 는 `last-status.json`).
 - **밖으로 나가는 것 — 요약 재료입니다.** 요약을 만들 때 시터링은 내 컴퓨터의 `claude` 에 **글자 수로 잘라 낸 재료(대화 발췌)**를 넘깁니다:
   세션의 첫 요청(최대 1,200자), 할 일 목록, 최근 대화 일부, 이전 요약 — 전체가 최대 9,000자로 잘립니다. 대화 원문 전체가 아닙니다.
   이것을 `claude` 가 보통 Anthropic 으로 보냅니다. 어느 계정·경로로 청구되는지는 시터링이 아니라 여러분의 `claude` 환경이 정합니다(§1).
